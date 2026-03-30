@@ -1,0 +1,7 @@
+body{
+    background-color: black;
+}
+.planet-name:hover{
+    color: white;
+    cursor: pointer;
+}
